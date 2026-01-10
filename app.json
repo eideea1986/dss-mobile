@@ -1,0 +1,20 @@
+{
+    "expo": {
+        "name": "DSS SmartGuard",
+        "slug": "dss-mobile-app",
+        "version": "1.0.0",
+        "orientation": "portrait",
+        "userInterfaceStyle": "dark",
+        "assetBundlePatterns": [
+            "**/*"
+        ],
+        "ios": {
+            "supportsTablet": true,
+            "bundleIdentifier": "com.dispecerat.smartguard"
+        },
+        "android": {
+            "package": "com.dispecerat.smartguard",
+            "usesCleartextTraffic": true
+        }
+    }
+}
